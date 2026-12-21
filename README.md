@@ -1,6 +1,6 @@
-# Image Converter
+# AtelioPic
 
-이미지 배경 제거·크기 조절·형식 변환 도구(Windows)의 설치 파일 배포용 저장소입니다. 내려받기는 **Releases** 에서 합니다.
+AtelioPic(이미지 배경 제거·크기 조절·형식 변환 도구, Windows)의 설치 파일 배포용 저장소입니다. 내려받기는 **Releases** 에서 합니다.
 
 ## 이용 조건
 
